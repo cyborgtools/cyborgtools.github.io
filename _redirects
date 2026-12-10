@@ -1,0 +1,5 @@
+# Old single-page URLs -> new Astro routes
+/strong-password-generator/ / 301
+/strong-password-generator/* / 301
+/privacy.html /privacy/ 301
+/index.html / 301

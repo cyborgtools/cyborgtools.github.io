@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://cyborgtools.github.io/sitemap.xml
+
+Sitemap: https://cyborgtools.pages.dev/sitemap.xml
