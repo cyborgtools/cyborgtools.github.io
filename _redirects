@@ -1,3 +1,17 @@
 # Old single-page URLs -> new Astro routes
 /privacy.html /privacy/ 301
 /index.html / 301
+
+# Old /{lang}/ generator URLs -> localized keyword slugs
+/es /es/generador-de-contrasenas/ 301
+/es/ /es/generador-de-contrasenas/ 301
+/fr /fr/generateur-de-mot-de-passe/ 301
+/fr/ /fr/generateur-de-mot-de-passe/ 301
+/de /de/passwort-generator/ 301
+/de/ /de/passwort-generator/ 301
+/it /it/generatore-di-password/ 301
+/it/ /it/generatore-di-password/ 301
+/pt /pt/gerador-de-senhas/ 301
+/pt/ /pt/gerador-de-senhas/ 301
+/pt-pt /pt-pt/gerador-de-palavras-passe/ 301
+/pt-pt/ /pt-pt/gerador-de-palavras-passe/ 301
