@@ -1,0 +1,14 @@
+# Security headers for Cloudflare Pages.
+# CSP allows the site's own assets, inline Astro scripts, Google AdSense, the
+# optional Have I Been Pwned request, and Cloudflare's network error reporting.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.googleapis.com https://*.googleadservices.com https://*.adtrafficquality.google https://*.l.google.com https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://*.google.com https://*.googlesyndication.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://*.gstatic.com https://fonts.gstatic.com; connect-src 'self' https://api.pwnedpasswords.com https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.googleapis.com https://*.googleadservices.com https://*.adtrafficquality.google https://*.l.google.com https://*.google-analytics.com https://*.googletagmanager.com https://*.cloudflare.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.googleadservices.com https://*.adtrafficquality.google https://*.l.google.com https://*.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; upgrade-insecure-requests
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
